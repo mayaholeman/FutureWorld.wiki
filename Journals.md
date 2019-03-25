@@ -10,7 +10,8 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ### Maya Holeman
 
-blah blah what I did
+- Worked with Josh set up Git with Unity
+- Created the tickets for Sprint 1
 
 ### Josh Palamuttam
 
