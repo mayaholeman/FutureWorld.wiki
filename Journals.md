@@ -14,5 +14,8 @@ The following journals outline each team member's accomplishments during Sprint 
 - Created the tickets for Sprint 1
 
 ### Josh Palamuttam
+- Worked with Maya to set up Git with Unity
+- Created the push request template
+- Updated to Unity 3.9, and started work with Maya on Issue #6 getting the Katya asset ready
 
 ### Jack Peterson
