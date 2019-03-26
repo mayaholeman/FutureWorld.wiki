@@ -8,6 +8,12 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ### Brock Grinstead
 
+- Worked with Maya and Josh to set up Git with Unity
+- Found asset to use as Security Robot
+- Researched how animation and animators work in Unity (1 hour)
+- Researched how AI Nav meshes work in Unity to follow a player object (1 hour)
+- Began implementing a simple scene to test functionality (1 hour)
+
 ### Maya Holeman
 
 - Worked with Josh set up Git with Unity
