@@ -28,3 +28,17 @@ The following journals outline each team member's accomplishments during Sprint 
 - Updated to Unity 3.9, and started work with Maya on Issue #6 getting the Katya asset ready
 
 ### Jack Peterson
+
+## Sprint 2 (3/29/2019 - 4/4/2019)
+
+The following journals outline each team member's accomplishments during Sprint 2.
+
+### Isaac Austin
+
+### Brock Grinstead
+
+### Maya Holeman
+
+### Josh Palamuttam
+
+### Jack Peterson
