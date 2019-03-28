@@ -16,8 +16,11 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ### Maya Holeman
 
-- Worked with Josh set up Git with Unity
-- Created the tickets for Sprint 1
+- Worked with Josh set up Git with Unity (3/21/2019 - 30 minutes)
+- Created the tickets for Sprint 1 (3/25/2019 - 15 minutes)
+- Started working on basic Katya asset with Josh (3/25/2019 - 1 hour)
+- Handling keyboard input for Katya walking (3/26/2019 - 30 mins)
+- The camera follows Katya as third-person view (3/28/2019 - 1 hour)
 
 ### Josh Palamuttam
 - Worked with Maya to set up Git with Unity
