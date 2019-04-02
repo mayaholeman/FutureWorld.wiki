@@ -29,9 +29,10 @@ The following journals outline each team member's accomplishments during Sprint 
 - The camera follows Katya as third-person view (3/28/2019 - 1 hour)
 
 ### Josh Palamuttam
-- Worked with Maya to set up Git with Unity
-- Created the push request template
-- Updated to Unity 3.9, and started work with Maya on Issue #6 getting the Katya asset ready
+- Worked with Maya to set up Git with Unity (3/21/2019 - 30 minutes)
+- Created the push request template (3/25/2019 - 15 minutes)
+- started work with Maya on Issue #6 getting the Katya asset ready (3/25/2019 - 1 hour)
+- Created a Level 1 branch, and added all of the created assets to the level 1 branch (3/26/2019 and 3/28/2019  - 2 hours)
 
 ### Jack Peterson
 - Created basic layout for training level
@@ -53,5 +54,6 @@ The following journals outline each team member's accomplishments during Sprint 
 - Added Katya jump and make Target interface for hit detection for any character with Josh (4/1/2019 - 1 hour)
 
 ### Josh Palamuttam
-
+- Created a script(interface) to shoot out bullets for Katya, and have all assets detect when shot (4/1/2019 - 2 hours)
+- Fixed Katya walking to use all WASD keys with Maya (4/1/2019 - 1 hour)
 ### Jack Peterson
