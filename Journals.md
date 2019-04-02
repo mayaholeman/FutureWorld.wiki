@@ -6,7 +6,7 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ### Isaac Austin
 
-- Worked with others to set up Git in class to work with Unity (1 hour)
+- Worked with others to set up Git to work with Unity in class (1 hour)
 - Found and edited asset for Standard Bot to fit our needs ([source](https://assetstore.unity.com/packages/3d/characters/robots/attack-bot-15120) (2 hours)
 - Created scene to test Standard Bot prefab (1 hour)
 - Coded basic movement algorithm for Standard Bot (2 hours)
