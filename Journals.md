@@ -49,6 +49,8 @@ The following journals outline each team member's accomplishments during Sprint 
 - Made a Box that shoots projectiles to help test projectiles and robots (1 hour)
 
 ### Maya Holeman
+- Fixed Katya walking to use all WASD keys with Josh (4/1/2019 - 1 hour)
+- Added Katya jump and make Target interface for hit detection for any character with Josh (4/1/2019 - 1 hour)
 
 ### Josh Palamuttam
 
