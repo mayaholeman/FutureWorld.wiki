@@ -43,6 +43,11 @@ The following journals outline each team member's accomplishments during Sprint 
 The following journals outline each team member's accomplishments during Sprint 2.
 
 ### Isaac Austin
+- Created a basic shooting entity that periodically fires projectiles in robot's path (1 hour)
+- Implemented logic for robot to be hit by projectile (2 hours)
+- Implemented damage mechanic upon being hit by projectile (1 hour)
+- Began unifying and organizing enemy codebase (2 hours)
+- Helped merge individual contributions (1 hour)
 
 ### Brock Grinstead
 - Implemented Projectile hit detection with the Security Robot (2 hours)
