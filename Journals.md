@@ -36,6 +36,9 @@ The following journals outline each team member's accomplishments during Sprint 
 ### Isaac Austin
 
 ### Brock Grinstead
+- Implemented Projectile hit detection with the Security Robot (2 hours)
+- Messed around with automatically despawning projectiles after a time frame (1 hour)
+- Made a Box that shoots projectiles to help test projectiles and robots (1 hour)
 
 ### Maya Holeman
 
