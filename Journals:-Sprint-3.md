@@ -2,7 +2,8 @@
 The following journals outline each team member's accomplishments during Sprint 3 (4/5/2019 - 4/18/2019)
 
 ## Isaac Austin
-
+- Changed Security and Standard robots to take damage from Raycast (1 hour)
+- Merged existing branches into my own to unify enemy codebases (1 hour)
 
 ## Brock Grinstead
 
