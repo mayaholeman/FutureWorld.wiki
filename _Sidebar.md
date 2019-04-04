@@ -1,3 +1,3 @@
-[[Journals: Sprint 1]]
+[[Home]]
 
-[[Journals: Sprint 2]]
+[[Journals]]
