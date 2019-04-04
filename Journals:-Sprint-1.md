@@ -1,0 +1,37 @@
+# Sprint 1 (3/22/2019 - 3/28/2019)
+
+The following journals outline each team member's accomplishments during Sprint 1.
+
+## Isaac Austin
+
+- Worked with others to set up Git to work with Unity in class (1 hour)
+- Found and edited asset for Standard Bot to fit our needs ([source](https://assetstore.unity.com/packages/3d/characters/robots/attack-bot-15120)) (2 hours)
+- Created scene to test Standard Bot prefab (1 hour)
+- Coded basic movement algorithm for Standard Bot (2 hours)
+- Researched enemy AI (1 hour)
+
+## Brock Grinstead
+
+- Worked with Maya and Josh to set up Git with Unity
+- Found asset to use as Security Robot
+- Researched how animation and animators work in Unity (1 hour)
+- Researched how AI Nav meshes work in Unity to follow a player object (1 hour)
+- Began implementing a simple scene to test functionality (1 hour)
+
+## Maya Holeman
+
+- Worked with Josh set up Git with Unity (3/21/2019 - 30 minutes)
+- Created the tickets for Sprint 1 (3/25/2019 - 15 minutes)
+- Started working on basic Katya asset with Josh (3/25/2019 - 1 hour)
+- Handling keyboard input for Katya walking (3/26/2019 - 30 mins)
+- The camera follows Katya as third-person view (3/28/2019 - 1 hour)
+
+## Josh Palamuttam
+- Worked with Maya to set up Git with Unity (3/21/2019 - 30 minutes)
+- Created the push request template (3/25/2019 - 15 minutes)
+- started work with Maya on Issue #6 getting the Katya asset ready (3/25/2019 - 1 hour)
+- Created a Level 1 branch, and added all of the created assets to the level 1 branch (3/26/2019 and 3/28/2019  - 2 hours)
+
+## Jack Peterson
+- Created basic layout for training level
+- Worked with Josh to merge everyone's branches
