@@ -1,4 +1,3 @@
-# Journals
 
 The team keeps a weekly journal of the work they accomplish in each sprint. Each sprint has a seperate page and lists each team member's tasks for that week, how much time they spent, and when they worked.
 
