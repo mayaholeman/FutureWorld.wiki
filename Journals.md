@@ -58,6 +58,7 @@ The following journals outline each team member's accomplishments during Sprint 
 - Fixed Katya walking to use all WASD keys with Josh (4/1/2019 - 1 hour)
 - Added Katya jump and make Target interface for hit detection for any character with Josh (4/1/2019 - 1 hour)
 - Added Katya sprint and made setting speeds in the Inspector easier (4/2/2019 - 2 hours)
+- Fixed Katya movement to be based on camera position and updated Shooting to use gun transform (4/4/2019 - 1 hour)
 
 ### Josh Palamuttam
 - Created a script(interface) to shoot out bullets for Katya, and have all assets detect when shot (4/1/2019 - 2 hours)
