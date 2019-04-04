@@ -1,4 +1,3 @@
-# Sprint 1 (3/22/2019 - 3/28/2019)
 
 The following journals outline each team member's accomplishments during Sprint 1.
 
