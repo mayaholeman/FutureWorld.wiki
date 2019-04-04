@@ -1,6 +1,5 @@
-# Sprint 2 (3/29/2019 - 4/4/2019)
 
-The following journals outline each team member's accomplishments during Sprint 2.
+The following journals outline each team member's accomplishments during Sprint 2 (3/29/2019 - 4/4/2019).
 
 ## Isaac Austin
 - Created a basic shooting entity that periodically fires projectiles in robot's path (1 hour)
