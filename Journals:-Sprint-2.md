@@ -12,6 +12,8 @@ The following journals outline each team member's accomplishments during Sprint 
 - Implemented Projectile hit detection with the Security Robot (2 hours)
 - Messed around with automatically despawning projectiles after a time frame (1 hour)
 - Made a Box that shoots projectiles to help test projectiles and robots (1 hour)
+- Looked into animations to use for our main character (1 hour)
+- Found additional animations and added them to our assets (1 hour)
 
 ## Maya Holeman
 - Fixed Katya walking to use all WASD keys with Josh (4/1/2019 - 1 hour)
