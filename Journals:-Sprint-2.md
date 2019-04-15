@@ -25,3 +25,4 @@ The following journals outline each team member's accomplishments during Sprint 
 - Created a script(interface) to shoot out bullets for Katya, and have all assets detect when shot (4/1/2019 - 2 hours)
 - Fixed Katya walking to use all WASD keys with Maya (4/1/2019 - 1 hour)
 ## Jack Peterson
+- Continued world layout design, finishing initial setups for worlds 2 and 3 (4/1/2019 - 2 hours)
