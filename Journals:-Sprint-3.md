@@ -7,6 +7,8 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ## Brock Grinstead
 - helped Maya with main character animation bugs (1 hour)
+- Changed security robot to use raycast and target interface (30 min)
+- Deconstructed the security robot into parts to use as world items (1 hour)
 
 ## Maya Holeman
 
