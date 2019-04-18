@@ -11,6 +11,9 @@ The following journals outline each team member's accomplishments during Sprint 
 - Deconstructed the security robot into parts to use as world items (1 hour)
 
 ## Maya Holeman
+- Worked with Brock to fix some Katya animation bugs (04-15-19 - 1 hour)
+- Added ability to jump and looked up how to move upstairs, tested ramp as the best solution (04-17-19 - 1 hour)
+- Worked with Josh to make crosshair (04-17-19 - 1 hour)
 
 ## Josh Palamuttam
 - Assembled Level 1 with everyone (1 hour, 04-15-19)
