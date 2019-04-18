@@ -19,4 +19,5 @@ The following journals outline each team member's accomplishments during Sprint 
 - Assembled Level 1 with everyone (1 hour, 04-15-19)
 - Created the bullet hole, hitmarker (3 hours, 04-17-19)
 - Created the crosshair (2 hours, 04-17-19)
+- Created Basic level 2 (1 hour, 04-18,19)
 ## Jack Peterson
