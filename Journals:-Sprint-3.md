@@ -7,8 +7,10 @@ The following journals outline each team member's accomplishments during Sprint 
 
 ## Brock Grinstead
 - helped Maya with main character animation bugs (1 hour)
-- Changed security robot to use raycast and target interface (30 min)
+- Changed security robot to use raycast and target interface (1 hour)
 - Deconstructed the security robot into parts to use as world items (1 hour)
+- Re-meshed each part of the deconstructed security robot so that they get rendered correctly (1 hour)
+- Found and sorted through texture assets to use on the floor and walls of the world layouts (1 hour)
 
 ## Maya Holeman
 - Worked with Brock to fix some Katya animation bugs (04-15-19 - 1 hour)
