@@ -4,6 +4,9 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Isaac Austin
 - Changed Security and Standard robots to take damage from Raycast (2 hours)
 - Merged existing branches into my own to unify enemy codebases (1 hour)
+- Created Titan robot model (2 hours)
+- Researched and tested shooting methods for Titan robot (2 hours)
+- Worked on basic Titan movement (1 hour)
 
 ## Brock Grinstead
 - helped Maya with main character animation bugs (1 hour)
