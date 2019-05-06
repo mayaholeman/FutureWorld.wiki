@@ -19,5 +19,7 @@ helped to reduce the bugs associated with the spherecast method (2 hours)
 - Edited Katya's running and walking speeds based on playtesting feedback (5/2/19 - 15 mins)
 
 ## Josh Palamuttam
+- Worked on Inventory system, creating interactable script, items script, and Inventory UI (04-27-19 9 hours)
+- Worked on Pause menu UI, and Main Menu, and creating transition between scenes (04-28-19 and 04-29-19 5 horus)
 
 ## Jack Peterson
