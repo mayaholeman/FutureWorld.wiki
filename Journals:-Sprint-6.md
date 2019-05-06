@@ -8,5 +8,5 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Maya Holeman
 
 ## Josh Palamuttam
-
+- Made health packs that Katya can use (2 hours - 5/3/19)
 ## Jack Peterson
