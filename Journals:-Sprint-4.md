@@ -6,6 +6,7 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Brock Grinstead
 
 ## Maya Holeman
+- Worked with team to integrate game for playtesting (4/22/19 - 1 hour)
 
 ## Josh Palamuttam
 
