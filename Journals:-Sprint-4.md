@@ -15,6 +15,7 @@ behavior after they see the player (2 hours)
 ## Maya Holeman
 - Worked with team to integrate game for playtesting (4/22/19 - 1 hour)
 - Worked with Brock to decide how to approach Katya's stealth mode and added tags to Katya that define her as normal or stealth (4/25/19 - 30 mins)
+- Researched how to implement vertical gun aiming and attempted to code something up. Determined this was not going to work with the character model we chose (4/24/19 - 1.5 hours)
 
 ## Josh Palamuttam
 - Worked with team to integrate game for playtesting (4/22/19 - 1 hour)
