@@ -17,5 +17,6 @@ behavior after they see the player (2 hours)
 - Worked with Brock to decide how to approach Katya's stealth mode and added tags to Katya that define her as normal or stealth (4/25/19 - 30 mins)
 
 ## Josh Palamuttam
-
+- Worked with team to integrate game for playtesting (4/22/19 - 1 hour)
+- Created a save and load system script (4/20/19 - 4 hours)
 ## Jack Peterson
