@@ -4,6 +4,12 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Isaac Austin
 
 ## Brock Grinstead
+- Found some textures for Jack to use on the world layout (30 min)
+- Made some minor AI adjustments for the Security robots (30 min)
+- Added a dying animation for the security robots before they get destroyed (1 hour)
+- changed the spherecast method of searching for the player to a cone of raycasts. This 
+helped to reduce the bugs associated with the spherecast method (2 hours)
+- shrunk some of the world 2 layout walls so that the robots can see over them (1 hour)
 
 ## Maya Holeman
 - Added Katya's health bar UI (4/29/19 - 1.5 hours)
