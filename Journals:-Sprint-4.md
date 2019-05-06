@@ -9,6 +9,8 @@ The following journals outline each team member's accomplishments during Sprint 
 - Added some basic AI logic regarding how the robots act before seeing the player and changing
 behavior after they see the player (2 hours)
 - Added a basic searching method for the player using the player tag and a sphere cast. (2 hours)
+- When the player is found and in range, the robots will look at the player and shoot. (2 hours)
+- Added a shooting animation to the security robots and adjusted it to the right speed and time duration (1.5 hours).
 
 ## Maya Holeman
 - Worked with team to integrate game for playtesting (4/22/19 - 1 hour)
