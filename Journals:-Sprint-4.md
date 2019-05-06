@@ -17,5 +17,6 @@ behavior after they see the player (2 hours)
 - Worked with Brock to decide how to approach Katya's stealth mode and added tags to Katya that define her as normal or stealth (4/25/19 - 30 mins)
 
 ## Josh Palamuttam
-
+- Worked on Inventory system, creating interactable script, items script, and Inventory UI (04-27-19 9 hours)
+- Worked on Pause menu UI, and Main Menu, and creating transition between scenes (04-28-19 and 04-29-19 5 horus)
 ## Jack Peterson
