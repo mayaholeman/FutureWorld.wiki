@@ -6,6 +6,7 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Brock Grinstead
 - Found some textures for Jack to use on the world layout (30 min)
 - Made some minor AI adjustments for the Security robots (30 min)
+- Made it so that the security robots do not damage each other when they shoot (1 hour).
 - Added a dying animation for the security robots before they get destroyed (1 hour)
 - changed the spherecast method of searching for the player to a cone of raycasts. This 
 helped to reduce the bugs associated with the spherecast method (2 hours)
