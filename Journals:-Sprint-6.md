@@ -4,6 +4,8 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Isaac Austin
 
 ## Brock Grinstead
+- More tuning to the security robots AI system (1 hour)
+- Worked on presentation (2 hours)
 
 ## Maya Holeman
 
