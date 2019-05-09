@@ -2,6 +2,10 @@
 The following journals outline each team member's accomplishments during Sprint 6 (5/3/2019 - 5/9/2019)
 
 ## Isaac Austin
+- Wrote Standard Bot movement script for later levels (1 hour)
+- Wrapped up Titan and Standard Bot, polished (2 hours)
+- Merged all of our changes together, fixed merge issues (3 hours)
+- Worked on presentation (1 hour)
 
 ## Brock Grinstead
 - More tuning to the security robots AI system (1 hour)
