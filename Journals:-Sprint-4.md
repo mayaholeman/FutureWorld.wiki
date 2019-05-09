@@ -2,6 +2,8 @@
 The following journals outline each team member's accomplishments during Sprint 4 (4/19/2019 - 4/25/2019)
 
 ## Isaac Austin
+- Worked on Titan Player Tracking (3 hours)
+- Unity crashed and my prefab was corrupted, which set me back about 6-8 hours of work. Worked to get about back to where I was (5 hours)
 
 ## Brock Grinstead
 - Shrunk Security robots so that they can properly navigate the world layout 2. (30 min)
