@@ -17,4 +17,6 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Josh Palamuttam
 - Made health packs that Katya can use (2 hours - 5/3/19)
 - Created a Dialogue System that the player can use, created this instead of making cutscenes (5 hours - 5-7-19)
+- Made game work seamlessly together, and integrated dialogue system as well (2 hours - 5/8/19)
+- Worked with team to get game completely set up (3 hours - 5/8/19)
 ## Jack Peterson
