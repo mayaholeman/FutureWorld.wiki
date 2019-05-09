@@ -12,7 +12,7 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Maya Holeman
 - Worked on presentation and started merging all the parts together (5/7/19 - 2 hours)
 - Added jump limit to Katya (5/8/19 - 1 hour)
-- Added wait times between levels and end of level dialogs (5/8/19 - 1 hour)
+- Added wait times between levels and end of level dialogs. Worked with team to debug and merge final game. (5/8/19 - 2.5 hour)
 
 ## Josh Palamuttam
 - Made health packs that Katya can use (2 hours - 5/3/19)
