@@ -1,5 +1,5 @@
 
-The following journals outline each team member's accomplishments during Sprint 3 (5/3/2019 - 5/9/2019)
+The following journals outline each team member's accomplishments during Sprint 6 (5/3/2019 - 5/9/2019)
 
 ## Isaac Austin
 
