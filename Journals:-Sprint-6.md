@@ -6,6 +6,8 @@ The following journals outline each team member's accomplishments during Sprint 
 ## Brock Grinstead
 - More tuning to the security robots AI system (1 hour)
 - Worked on presentation (2 hours)
+- Added enemies to levels 3 and 4 (1.5 hours)
+- Assigned presentation slides (30 min)
 
 ## Maya Holeman
 - Worked on presentation and started merging all the parts together (5/7/19 - 2 hours)
