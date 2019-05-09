@@ -2,6 +2,10 @@
 The following journals outline each team member's accomplishments during Sprint 5 (4/26/2019 - 5/2/2019)
 
 ## Isaac Austin
+- Titan Field of View (FOV) detection (2 hours)
+- Titan FOV detection through walls using Raycasting (3 hours)
+- Perfected Titan beam shot (2 hours)
+
 
 ## Brock Grinstead
 - Found some textures for Jack to use on the world layout (30 min)
